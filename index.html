@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍽️ FoodPicker</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+
+            <div class="logo">
+                <h1>🍽️ FoodPicker</h1>
+                <p>Bingung mau makan apa hari ini?</p>
+            </div>
+
+            <button id="themeBtn">
+                🌙 Dark Mode
+            </button>
+
+        </div>
+    </header>
+
+    <!-- Main -->
+    <main class="container">
+
+        <!-- Input Card -->
+        <section class="card">
+
+            <h2>Tambah Makanan</h2>
+
+            <div class="input-group">
+
+                <input
+                    type="text"
+                    id="foodInput"
+                    placeholder="Contoh: Bakso">
+
+                <button id="addBtn">
+                    ➕ Tambah
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Food List -->
+        <section class="card">
+
+            <h2>Daftar Makanan</h2>
+
+            <ul id="foodList">
+
+                <!-- Akan diisi JavaScript -->
+
+            </ul>
+
+        </section>
+
+        <!-- Random Picker -->
+        <section class="card center">
+
+            <h2>🎲 Pilih Acak</h2>
+
+            <button id="randomBtn">
+                Pilih Sekarang
+            </button>
+
+            <div id="result">
+
+                Belum ada pilihan.
+
+            </div>
+
+        </section>
+
+        <!-- History -->
+        <section class="card">
+
+    <div class="history-header">
+
+        <h2>📜 Riwayat</h2>
+
+        <button id="clearHistoryBtn">
+            🗑️ Hapus Riwayat
+        </button>
+
+    </div>
+
+    <ul id="historyList"></ul>
+
+</section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 FoodPicker | Dibuat dengan ❤️ menggunakan HTML, CSS, dan JavaScript.
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
